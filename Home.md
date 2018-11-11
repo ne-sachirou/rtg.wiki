@@ -1,4 +1,6 @@
-- 環境構築
-  - [Setup](Setup)
-  - [Hello,World!](Hello,World!)
-- ペアプロ
+## Getting Started
+
+* [Setup](../Setup)
+* [Hello, Elixir!](../Hello,-Elixir!)
+
+## Tasks
