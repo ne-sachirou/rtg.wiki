@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [Setup](../Setup)
-* [Hello, Elixir!](../Hello,-Elixir!)
+* [Setup](Setup)
+* [Hello, Elixir!](Hello,-Elixir!)
 
 ## Tasks
