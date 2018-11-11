@@ -20,3 +20,8 @@ iex> [x: 42][:x]
 ```
 
 [Introduction](https://elixir-lang.org/getting-started/introduction.html)でしばらく遊んでみてください。
+
+Phoenixのsampleアプリを作って見るのもよいでしょう。
+
+* [Installation](https://hexdocs.pm/phoenix/installation.html)
+* [Up and Running](https://hexdocs.pm/phoenix/up_and_running.html)
