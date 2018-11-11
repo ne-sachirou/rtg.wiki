@@ -1,11 +1,16 @@
-# Mac
-Homebrewをインストールする。
+## Mac
+[Homebrew](https://brew.sh/index_ja)をインストールする。
 
 ```sh
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-Elixir、MySQL、Node.jsをインストールする。
+* [Elixir](https://elixir-lang.org/)
+* [MySQL](https://www.mysql.com/jp/)
+* [Redis](https://redis.io/)
+* [Node.js](https://nodejs.org/ja/)
+
+をインストールする。
 
 ```sh
 brew update
@@ -40,8 +45,11 @@ mix coveralls
 iex -S mix phx.server
 ```
 
-アクセスする。真っ白なページが表示される。
+Webブラウザを2つ起動する。
 
 ```sh
-open http://localhost:4000/
+'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --profile-directory='/tmp/rtg/Chrome/1' &
+'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --profile-directory='/tmp/rtg/Chrome/2' &
 ```
+
+両方のWebブラウザで http://localhost:4000/ にアクセスする。デモが表示される。
