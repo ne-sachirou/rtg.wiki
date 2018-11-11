@@ -14,7 +14,7 @@
 
 ```sh
 brew update
-brew install elixir mysql redis node libyaml
+brew install elixir mysql@5.7 redis node libyaml
 ```
 
 MySQLとRedisを起動する。
